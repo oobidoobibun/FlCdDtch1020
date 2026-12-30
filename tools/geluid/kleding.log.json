@@ -1,0 +1,315 @@
+{
+ "de jas": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De jas."
+ },
+ "Ik doe mijn jas aan.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik doe mijn jas aan."
+ },
+ "Daar zijn twee jassen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee jassen."
+ },
+ "de broek": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De broek"
+ },
+ "Zijn broek is blauw.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zijn broek is blauw."
+ },
+ "Daar zijn twee broeken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee broeken."
+ },
+ "het shirt": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "het scherp.",
+  "MISLUKT": true
+ },
+ "Het shirt is nieuw.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Het shirt is nieuw."
+ },
+ "Daar zijn twee shirts.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee shirts."
+ },
+ "het overhemd": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "het overhemd"
+ },
+ "Hij draagt een overhemd.": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "Hij draagt een overhemd."
+ },
+ "Daar zijn twee overhemden.": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee overhemden."
+ },
+ "de jurk": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Yerke.",
+  "MISLUKT": true
+ },
+ "De jurk is mooi.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De jurk is mooi."
+ },
+ "Daar zijn twee jurken.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee jurken."
+ },
+ "de sok": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "De sok."
+ },
+ "Waar is mijn sok?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Waar is mijn sok?"
+ },
+ "Daar zijn twee sokken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee sokken."
+ },
+ "de schoen": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De schoen."
+ },
+ "Mijn schoen is nat.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Mijn schoen is nat."
+ },
+ "Daar zijn twee schoenen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee schoenen."
+ },
+ "de laars": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Lars",
+  "MISLUKT": true
+ },
+ "De laars is groot.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De laars is groot."
+ },
+ "Daar zijn twee laarzen.": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "Daar zijn twee laarzen."
+ },
+ "de pet": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De pet."
+ },
+ "Hij draagt een pet.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Hij draagt een pet."
+ },
+ "Daar zijn twee petten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee pattern.",
+  "MISLUKT": true
+ },
+ "de hoed": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De root.",
+  "MISLUKT": true
+ },
+ "Zij draagt een hoed.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zij draagt een hoed."
+ },
+ "Daar zijn twee hoeden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee hoeden."
+ },
+ "de handschoen": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de handschoen"
+ },
+ "Waar is mijn handschoen?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Waar is mijn handschoen?"
+ },
+ "Daar zijn twee handschoenen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee handschoenen."
+ },
+ "de sjaal": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Shell",
+  "MISLUKT": true
+ },
+ "Ik draag een sjaal.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik draag een zaal.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee sjaals.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee saals.",
+  "MISLUKT": true
+ },
+ "de bril": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De bril."
+ },
+ "Ik draag een bril.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik draag een bril."
+ },
+ "Daar zijn twee brillen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee brillen."
+ },
+ "de zonnebril": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De zone op de eeuw",
+  "MISLUKT": true
+ },
+ "Waar is mijn zonnebril?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Waar is mijn zonnebril?"
+ },
+ "Daar zijn twee zonnebrillen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee zonnebrillen."
+ },
+ "de tas": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Detas",
+  "MISLUKT": true
+ },
+ "Mijn tas is zwaar.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Mijn tas is zwaar."
+ },
+ "Daar zijn twee tassen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee tassen."
+ },
+ "de rugzak": {
+  "stem": "pim",
+  "snelheid": 0.9,
+  "herkend": "De rugzak"
+ },
+ "Ik heb een rugzak.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik heb een rugzak."
+ },
+ "Daar zijn twee rugzakken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee rugzakken."
+ },
+ "de portemonnee": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Portemonnaie",
+  "MISLUKT": true
+ },
+ "Mijn portemonnee is leeg.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Mijn portemonnee is leeg."
+ },
+ "Daar zijn twee portemonnees.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee portemonnees."
+ },
+ "de ring": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "De ring."
+ },
+ "Zij draagt een ring.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zij draagt een ring."
+ },
+ "Daar zijn twee ringen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee ringen."
+ },
+ "het horloge": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het hoorlogen.",
+  "MISLUKT": true
+ },
+ "Het horloge is duur.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het horlogen is duur.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee horloges.": {
+  "stem": "ronnie",
+  "snelheid": 0.95,
+  "herkend": "Daar zijn twee horloges."
+ },
+ "de paraplu": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De paraplu"
+ },
+ "Ik heb een paraplu.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Ik heb een paraplu."
+ },
+ "Daar zijn twee paraplu's.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee paraplus."
+ }
+}
