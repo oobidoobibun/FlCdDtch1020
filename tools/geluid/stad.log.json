@@ -1,0 +1,243 @@
+{
+ "de kerk": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De kerk."
+ },
+ "De kerk is oud.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De kerk is oud."
+ },
+ "Daar zijn twee kerken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee kerken."
+ },
+ "de moskee": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "De Moskee"
+ },
+ "De moskee is groot.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De moskee is groot."
+ },
+ "Daar zijn twee moskeeën.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee moskeën.",
+  "MISLUKT": true
+ },
+ "de winkel": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De winkel."
+ },
+ "De winkel is open.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De winkel is open."
+ },
+ "Daar zijn twee winkels.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee winkels."
+ },
+ "de school": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De school."
+ },
+ "De school begint om negen uur.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De school begint om negen uur."
+ },
+ "Daar zijn twee scholen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee scholen."
+ },
+ "het hotel": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Het hotel."
+ },
+ "Het hotel is duur.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het hotel is duur."
+ },
+ "Daar zijn twee hotels.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee hotels."
+ },
+ "de bioscoop": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "De bioscoop."
+ },
+ "Wij gaan naar de bioscoop.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Wij gaan naar de bioscoop."
+ },
+ "Daar zijn twee bioscopen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee bioscopen."
+ },
+ "het postkantoor": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "Het postkantoor."
+ },
+ "Ik ga naar het postkantoor.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Ik ga naar het postkantoor."
+ },
+ "Daar zijn twee postkantoren.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee postkantoren."
+ },
+ "de fabriek": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De fabriek."
+ },
+ "Hij werkt in een fabriek.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Hij werkt in een fabriek."
+ },
+ "Daar zijn twee fabrieken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee fabrieken."
+ },
+ "het kasteel": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het kasteel."
+ },
+ "Het kasteel staat op een berg.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het kasteel staat op een berg."
+ },
+ "Daar zijn twee kastelen.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee kastelen."
+ },
+ "het stoplicht": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het stoplicht."
+ },
+ "Het stoplicht is rood.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het stoplicht is rood."
+ },
+ "Daar zijn twee stoplichten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee stoplichten."
+ },
+ "de brug": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De brug."
+ },
+ "De brug is lang.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De brug is lang."
+ },
+ "Daar zijn twee bruggen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee bruggen."
+ },
+ "de fontein": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "de Fontein"
+ },
+ "De fontein staat in het park.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De fontein staat in het park."
+ },
+ "Daar zijn twee fonteinen.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Daar zijn twee fonteinen."
+ },
+ "het park": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het park."
+ },
+ "Wij lopen in het park.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Wij lopen in het park."
+ },
+ "Daar zijn twee parken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee parken."
+ },
+ "de brievenbus": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "De brievenbus."
+ },
+ "De brievenbus is rood.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De brievenbus is rood."
+ },
+ "Daar zijn twee brievenbussen.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee brievenbussen."
+ },
+ "de politieagent": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de politieagent"
+ },
+ "De politieagent helpt mij.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De politieagent helpt mij."
+ },
+ "Daar zijn twee politieagenten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee politieagenten."
+ },
+ "de winkelwagen": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De winkelwagen"
+ },
+ "Ik pak een winkelwagen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik pak een winkelwagen."
+ },
+ "Daar zijn twee winkelwagens.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee winkelwagens."
+ }
+}
