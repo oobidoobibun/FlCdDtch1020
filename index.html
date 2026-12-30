@@ -184,7 +184,14 @@ function zoekStem(){
   const nl=v.filter(x=>x.lang.toLowerCase().startsWith("nl"));
   // Beste eerst: Premium/Enhanced, dan nl-NL, dan de rest
   const punten=x=>(/premium|enhanced|verbeterd|uitgebreid|natural/i.test(x.name)?4:0)+(x.lang.replace("_","-").toLowerCase()==="nl-nl"?2:0)+(x.localService?1:0);
-  stem=nl.sort((x,y)=>punten(y)-punten(x))[0]||null;
+  let gekozen=null;try{gekozen=localStorage.getItem("nl-a1-stem");}catch(e){}
+  stem=nl.find(x=>x.name===gekozen)||nl.sort((x,y)=>punten(y)-punten(x))[0]||null;
+}
+function stemLijst(){
+  if(!("speechSynthesis" in window))return "";
+  const nl=speechSynthesis.getVoices().filter(x=>x.lang.toLowerCase().startsWith("nl"));
+  if(!nl.length)return "";
+  return nl.map(x=>`<button data-a="zetStem" data-n="${x.name.replace(/"/g,"&quot;")}" style="width:100%;margin-top:8px">${stem&&stem.name===x.name?"✅ ":""}${x.name} <small>(${x.lang})</small></button>`).join("");
 }
 function kiesStem(){
   zoekStem();
@@ -322,7 +329,8 @@ function instel(){
   <div class="panel"><div class="prompt">Geluid</div>
     <p class="mute" style="margin:6px 0 10px">Hoor je niets? Zet de stilteschakelaar uit en zet het volume hoger.</p>
     <button data-a="testStem">🔊 Test</button>
-    <div id="stemnaam" class="mute" style="margin-top:8px;min-height:1.4em" role="status"></div></div>
+    <div id="stemnaam" class="mute" style="margin-top:8px;min-height:1.4em" role="status"></div>
+    <div class="prompt" style="margin-top:14px">Kies een stem</div><div id="stemlijst">${stemLijst()}</div></div>
   <button data-a="wis">🗑️ Alles wissen</button>`;
 }
 function klaar(){
@@ -400,6 +408,8 @@ document.addEventListener("click",e=>{
     case "verder":return volgende();
     case "testStem":{zeg("Goedendag. Ik leer Nederlands.");zoekStem();
       const e=document.getElementById("stemnaam");if(e)e.textContent=stem?"Stem: "+stem.name:"🔇 Geen Nederlandse stem";return;}
+    case "zetStem":{try{localStorage.setItem("nl-a1-stem",b.dataset.n);}catch(x){}
+      zoekStem();render();zeg("Goedendag. Ik leer Nederlands.");return;}
     case "toon":S.getoond=true;render();return zeg(spreekTekst(c));
     case "punt":{const p=+b.dataset.p;resultaat(p>1,p);return volgende();}
     case "kiesPlaatje":case "kiesWoord":{
