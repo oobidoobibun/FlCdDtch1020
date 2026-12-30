@@ -1,0 +1,338 @@
+{
+ "het huis": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "Het huis"
+ },
+ "Mijn huis is groot.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn huis is groot."
+ },
+ "Daar zijn twee huizen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee huizen."
+ },
+ "de deur": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De deur."
+ },
+ "De deur is open.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De deur is open."
+ },
+ "Daar zijn twee deuren.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee deuren."
+ },
+ "het raam": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het raam."
+ },
+ "Het raam is schoon.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het raam is schoon."
+ },
+ "Daar zijn twee ramen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee ramen."
+ },
+ "het bed": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Het bed"
+ },
+ "Ik slaap in mijn bed.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Ik slaap in mijn bed."
+ },
+ "Daar zijn twee bedden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee bedden."
+ },
+ "de stoel": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De stoel."
+ },
+ "De stoel is bruin.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De stoel is bruin."
+ },
+ "Daar zijn twee stoelen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee stoelen."
+ },
+ "de bank": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "De bank."
+ },
+ "Zij zit op de bank.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zij zit op de bank."
+ },
+ "Daar zijn twee banken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee banken."
+ },
+ "de lamp": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Lamp."
+ },
+ "De lamp is aan.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De lamp is aan."
+ },
+ "Daar zijn twee lampen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee lampen."
+ },
+ "de douche": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De douche."
+ },
+ "Ik neem een douche.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik neem een douche."
+ },
+ "Daar zijn twee douches.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee doges.",
+  "MISLUKT": true
+ },
+ "het bad": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Het bad."
+ },
+ "Hij zit in het bad.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Hij zit in het bad."
+ },
+ "Daar zijn twee baden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee baden."
+ },
+ "het toilet": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Het toilet."
+ },
+ "Het toilet is daar.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het toilet is daar."
+ },
+ "Daar zijn twee toiletten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee toiletten."
+ },
+ "de spiegel": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De spiegel"
+ },
+ "Ik kijk in de spiegel.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik kijk in de spiegel."
+ },
+ "Daar zijn twee spiegels.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee spiegels."
+ },
+ "de televisie": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "de televisie,"
+ },
+ "Wij kijken televisie.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Wij kijken televisie."
+ },
+ "Daar zijn twee televisies.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee televisies."
+ },
+ "de radio": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de radio"
+ },
+ "De radio staat aan.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De radio staat aan."
+ },
+ "Daar zijn twee radio's.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee radios."
+ },
+ "de bezem": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De basin.",
+  "MISLUKT": true
+ },
+ "Ik pak de bezem.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik pak de besen.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee bezems.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee basens.",
+  "MISLUKT": true
+ },
+ "de emmer": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De emmer."
+ },
+ "De emmer is vol.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De emmer is vol."
+ },
+ "Daar zijn twee emmers.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee emmers."
+ },
+ "de lepel": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "de lepel"
+ },
+ "Ik eet soep met een lepel.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik eet soep met een lepel."
+ },
+ "Daar zijn twee lepels.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee lepels."
+ },
+ "het mes": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Het mes."
+ },
+ "Hij snijdt brood met een mes.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Hij snijdt brood met een mes."
+ },
+ "Daar zijn twee messen.": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "Daar zijn twee messen."
+ },
+ "het bord": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het bord."
+ },
+ "Ik eet van een bord.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik eet van een bord."
+ },
+ "Daar zijn twee borden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee borden."
+ },
+ "het boek": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "het boek"
+ },
+ "Zij leest een boek.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zij leest een boek."
+ },
+ "Daar zijn twee boeken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee boeken."
+ },
+ "de kaars": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De kaars"
+ },
+ "De kaars brandt.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De kaars brandt."
+ },
+ "Daar zijn twee kaarsen.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee kaarsen."
+ },
+ "de sleutel": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De sleutel."
+ },
+ "Ik heb een sleutel.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik heb een sleutel."
+ },
+ "Daar zijn twee sleutels.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee sleutels."
+ },
+ "de wekker": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Wecker",
+  "MISLUKT": true
+ },
+ "De wekker gaat om zeven uur.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De wekker gaat om 7 uur.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee wekkers.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee wekkers."
+ }
+}
