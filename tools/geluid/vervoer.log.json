@@ -1,0 +1,290 @@
+{
+ "de fiets": {
+  "stem": "ronnie",
+  "snelheid": 0.95,
+  "herkend": "de fiets,"
+ },
+ "Ik ga met de fiets naar school.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik ga met de fiets naar school."
+ },
+ "Daar zijn twee fietsen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee fietsen."
+ },
+ "de auto": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de auto"
+ },
+ "De auto is rood.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "De auto is rood."
+ },
+ "Daar zijn twee auto's.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee auto's."
+ },
+ "de bus": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De bus."
+ },
+ "De bus is te laat.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De bus is te laat."
+ },
+ "Daar zijn twee bussen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee bussen."
+ },
+ "de trein": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De trein."
+ },
+ "Ik reis met de trein.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik reis met de trein."
+ },
+ "Daar zijn twee treinen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee treinen."
+ },
+ "de tram": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De tram."
+ },
+ "De tram rijdt langs mijn huis.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De tram rijdt langs mijn huis."
+ },
+ "Daar zijn twee trams.": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "Daar zijn twee trams."
+ },
+ "de metro": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de metro"
+ },
+ "Ik neem de metro naar het centrum.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik neem de metro naar het centrum."
+ },
+ "Daar zijn twee metro's.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee metros."
+ },
+ "het vliegtuig": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het vliegtuig"
+ },
+ "Het vliegtuig vliegt hoog.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het vliegtuig vliegt hoog."
+ },
+ "Daar zijn twee vliegtuigen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee vliegtuigen."
+ },
+ "het schip": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het schip."
+ },
+ "Het schip is groot.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het schip is groot."
+ },
+ "Daar zijn twee schepen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee schepen."
+ },
+ "de boot": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De boot"
+ },
+ "De boot vaart op het water.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De boot vaart op het water."
+ },
+ "Daar zijn twee boten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee boten."
+ },
+ "de vrachtwagen": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De Vrachtwagen"
+ },
+ "De vrachtwagen rijdt langzaam.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De vrachtwagen rijdt langzaam."
+ },
+ "Daar zijn twee vrachtwagens.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee vrachtwagens."
+ },
+ "de taxi": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De taxi."
+ },
+ "Ik neem een taxi.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik neem een taxi."
+ },
+ "Daar zijn twee taxi's.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee taxis."
+ },
+ "de motor": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de motor"
+ },
+ "Hij rijdt op een motor.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Hij rijdt op een motor."
+ },
+ "Daar zijn twee motoren.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee motoren."
+ },
+ "de scooter": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de scooter"
+ },
+ "Zij heeft een scooter.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zij heeft een scooter."
+ },
+ "Daar zijn twee scooters.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee scooters."
+ },
+ "de helikopter": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de helikopter"
+ },
+ "De helikopter vliegt boven de stad.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De helikopter vliegt boven de stad."
+ },
+ "Daar zijn twee helikopters.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee helikopters."
+ },
+ "de tractor": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De tractor."
+ },
+ "De boer rijdt op een tractor.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "De boer rijdt op een tractor."
+ },
+ "Daar zijn twee tractoren.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee tractoren."
+ },
+ "het station": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "Het station"
+ },
+ "Het station is in het centrum.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het station is in het centrum."
+ },
+ "Daar zijn twee stations.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee stations."
+ },
+ "de bushalte": {
+  "stem": "pim",
+  "snelheid": 0.7,
+  "herkend": "De bushalte"
+ },
+ "Ik wacht bij de bushalte.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik wacht bij de bus halten.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee bushaltes.": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "Daar zijn twee bushaltes."
+ },
+ "de parkeerplaats": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De park hier plaats.",
+  "MISLUKT": true
+ },
+ "Er is een lege parkeerplaats.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Er is een lege parkeerplaats."
+ },
+ "Daar zijn twee parkeerplaatsen.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Daar zijn twee parkeerplaatsen."
+ },
+ "het tankstation": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het dankst dat je ons",
+  "MISLUKT": true
+ },
+ "Ik tank bij het tankstation.": {
+  "stem": "ronnie",
+  "snelheid": 0.95,
+  "herkend": "Ik tank bij het tankstation."
+ },
+ "Daar zijn twee tankstations.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee tankstations."
+ }
+}
