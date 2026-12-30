@@ -1,0 +1,248 @@
+{
+ "warm": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Vam.",
+  "MISLUKT": true
+ },
+ "De soep is warm.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De soep is warm."
+ },
+ "koud": {
+  "stem": "ronnie",
+  "snelheid": 0.95,
+  "herkend": "Koud."
+ },
+ "Het ijs is koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het ijs is koud."
+ },
+ "groot": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "groot"
+ },
+ "De olifant is groot.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De olifant is groot."
+ },
+ "klein": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Klein."
+ },
+ "De mier is klein.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De mier is klein."
+ },
+ "oud": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Out.",
+  "MISLUKT": true
+ },
+ "De man is oud.": {
+  "stem": "ronnie",
+  "snelheid": 1.0,
+  "herkend": "De man is oud."
+ },
+ "jong": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "John",
+  "MISLUKT": true
+ },
+ "De baby is jong.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De baby is jong."
+ },
+ "nat": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Not",
+  "MISLUKT": true
+ },
+ "De handen zijn nat.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De handen zijn nat."
+ },
+ "droog": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Droog."
+ },
+ "De woestijn is droog.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De woestijn is droog."
+ },
+ "snel": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Snel."
+ },
+ "De tijger is snel.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De tijger is snel."
+ },
+ "langzaam": {
+  "stem": "pim",
+  "snelheid": 0.7,
+  "herkend": "Langzaam."
+ },
+ "De schildpad is langzaam.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De schildpad is langzaam."
+ },
+ "blij": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Blij."
+ },
+ "Ik ben blij.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik ben blij."
+ },
+ "boos": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Bos.",
+  "MISLUKT": true
+ },
+ "Hij is boos.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Hij is boos."
+ },
+ "verdrietig": {
+  "stem": "ronnie",
+  "snelheid": 1.0,
+  "herkend": "Verdrietig."
+ },
+ "Zij is verdrietig.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Zij is verdrietig."
+ },
+ "moe": {
+  "stem": "pim",
+  "snelheid": 0.9,
+  "herkend": "Moe"
+ },
+ "Ik ben moe.": {
+  "stem": "ronnie",
+  "snelheid": 0.95,
+  "herkend": "Ik ben moe."
+ },
+ "ziek": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "Ziek."
+ },
+ "Hij is ziek.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Hij is ziek."
+ },
+ "gezond": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Gezond."
+ },
+ "De sla is gezond.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De sla is gezond."
+ },
+ "duur": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Dur",
+  "MISLUKT": true
+ },
+ "De ring is duur.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De ring is duur."
+ },
+ "goedkoop": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Goedkoop."
+ },
+ "De pen is goedkoop.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De pen is goedkoop."
+ },
+ "open": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Open"
+ },
+ "De deur is open.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De deur is open."
+ },
+ "dicht": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Dicht."
+ },
+ "De deur is dicht.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De deur is dicht."
+ },
+ "hoog": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Hoog."
+ },
+ "De toren is hoog.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De toren is hoog."
+ },
+ "zwaar": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zwaar."
+ },
+ "De tas is zwaar.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De tas is zwaar."
+ },
+ "nieuw": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Nieuw."
+ },
+ "De fiets is nieuw.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De fiets is nieuw."
+ },
+ "schoon": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Schoon."
+ },
+ "De tafel is schoon.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De tafel is schoon."
+ }
+}
