@@ -1,0 +1,252 @@
+{
+ "de zon": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De zon"
+ },
+ "De zon is warm.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De zon is warm."
+ },
+ "de regen": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De regen."
+ },
+ "De regen is koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De regen is koud."
+ },
+ "de sneeuw": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De sneeuw."
+ },
+ "De sneeuw is wit.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De sneeuw is wit."
+ },
+ "de wind": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de wind"
+ },
+ "De wind is koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De wind is koud."
+ },
+ "de wolk": {
+  "stem": "pim",
+  "snelheid": 0.9,
+  "herkend": "De wolk."
+ },
+ "Ik zie een wolk.": {
+  "stem": "ronnie",
+  "snelheid": 1.0,
+  "herkend": "Ik zie een wolk."
+ },
+ "Daar zijn twee wolken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee wolken."
+ },
+ "het onweer": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het onweer"
+ },
+ "Ik ben bang voor het onweer.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik ben bang voor het onweer."
+ },
+ "de mist": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De mist."
+ },
+ "In de mist zie ik niets.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In de mist zie ik niets."
+ },
+ "de regenboog": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Regenboog."
+ },
+ "Ik zie een regenboog.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik zie een regenboog."
+ },
+ "Daar zijn twee regenbogen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee regenbogen."
+ },
+ "de bliksem": {
+  "stem": "pim",
+  "snelheid": 0.9,
+  "herkend": "De Bliksem."
+ },
+ "Ik zie de bliksem.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik zie de bliksem."
+ },
+ "de klok": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De klok."
+ },
+ "De klok hangt aan de muur.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De klok hangt aan de muur."
+ },
+ "Daar zijn twee klokken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee klokken."
+ },
+ "de kalender": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De calendar.",
+  "MISLUKT": true
+ },
+ "De kalender hangt aan de muur.": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "De kalender hangt aan de muur."
+ },
+ "Daar zijn twee kalenders.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee calendars.",
+  "MISLUKT": true
+ },
+ "de ochtend": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Ochtend"
+ },
+ "Ik drink koffie in de ochtend.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik drink koffie in de ochtend."
+ },
+ "Daar zijn twee ochtenden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee ochtenden."
+ },
+ "de avond": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De avond."
+ },
+ "Ik eet in de avond.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik eet in de avond."
+ },
+ "Daar zijn twee avonden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee avonden."
+ },
+ "de nacht": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de nacht"
+ },
+ "In de nacht slaap ik.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In de nacht slaap ik."
+ },
+ "Daar zijn twee nachten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee nachten."
+ },
+ "de maan": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De man",
+  "MISLUKT": true
+ },
+ "De maan is mooi.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De man is mooi.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee manen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee maanden.",
+  "MISLUKT": true
+ },
+ "de ster": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de ster"
+ },
+ "Ik zie een ster.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Ik zie een ster."
+ },
+ "Daar zijn twee sterren.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee sterren."
+ },
+ "de lente": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Lente"
+ },
+ "In de lente is het mooi.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In de lente is het mooi."
+ },
+ "de zomer": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De zomer"
+ },
+ "In de zomer is het warm.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In de zomer is het warm."
+ },
+ "de herfst": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De Herfst."
+ },
+ "In de herfst is het koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In de herfst is het koud."
+ },
+ "de winter": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de winter"
+ },
+ "In de winter is het koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In de winter is het koud."
+ }
+}

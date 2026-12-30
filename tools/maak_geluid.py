@@ -20,9 +20,9 @@ def haal_teksten(html, deck_id):
     if not m:
         sys.exit("deck niet gevonden: " + deck_id)
     teksten = []
-    for rij in re.finditer(r'\["([^"]+)","(de|het)",(null|"[^"]*"),"[^"]+","([^"]+)"\]', m.group(1)):
+    for rij in re.finditer(r'\["([^"]+)","(de|het|)",(null|"[^"]*"),"[^"]+","([^"]+)"\]', m.group(1)):
         w, a, p, z = rij.groups()
-        teksten += [a + " " + w, z]
+        teksten += [(a + " " + w).strip(), z]
         if p != "null":
             teksten.append("Daar zijn twee " + p.strip('"') + ".")
     return list(dict.fromkeys(teksten))
