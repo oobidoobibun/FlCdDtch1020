@@ -1,0 +1,317 @@
+{
+ "het oog": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het oog."
+ },
+ "Mijn oog doet pijn.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn oog doet pijn."
+ },
+ "Daar zijn twee ogen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee ogen."
+ },
+ "het oor": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Het oor"
+ },
+ "Mijn oor is koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn oor is koud."
+ },
+ "Daar zijn twee oren.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee oren."
+ },
+ "de neus": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De neus."
+ },
+ "Zij heeft een kleine neus.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Zij heeft een kleine neus."
+ },
+ "Daar zijn twee neuzen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee neusen.",
+  "MISLUKT": true
+ },
+ "de mond": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De mond."
+ },
+ "Doe je mond open.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Doe je mond open."
+ },
+ "Daar zijn twee monden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee monden."
+ },
+ "de tand": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De tand."
+ },
+ "Mijn tand doet pijn.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Mijn tand doet pijn."
+ },
+ "Daar zijn twee tanden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee tanden."
+ },
+ "de hand": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De hand."
+ },
+ "Geef mij je hand.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Geef mij je hand."
+ },
+ "Daar zijn twee handen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee handen."
+ },
+ "de arm": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De arm."
+ },
+ "Mijn arm doet pijn.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Mijn arm doet pijn."
+ },
+ "Daar zijn twee armen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee armen."
+ },
+ "het been": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Het been"
+ },
+ "Mijn been is moe.": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "Mijn been is moe."
+ },
+ "Daar zijn twee benen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee benen."
+ },
+ "de voet": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "de voet"
+ },
+ "Mijn voet is koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn voet is koud."
+ },
+ "Daar zijn twee voeten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee voeten."
+ },
+ "het hart": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Het hart."
+ },
+ "Mijn hart klopt snel.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn hart klopt snel."
+ },
+ "Daar zijn twee harten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee harten."
+ },
+ "de tong": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "De tong."
+ },
+ "Steek je tong uit.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zek je tom uit.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee tongen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee tongen."
+ },
+ "het bot": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Pet de bolt.",
+  "MISLUKT": true
+ },
+ "Het bot is gebroken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het bod is gebroken.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee botten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee botten."
+ },
+ "de dokter": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De dokter."
+ },
+ "De dokter helpt mij.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De dokter helpt mij."
+ },
+ "Daar zijn twee dokters.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee dokters."
+ },
+ "het ziekenhuis": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Het ziekenhuis"
+ },
+ "Hij ligt in het ziekenhuis.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Hij ligt in het ziekenhuis."
+ },
+ "Daar zijn twee ziekenhuizen.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee ziekenhuizen."
+ },
+ "de ambulance": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de ambulance"
+ },
+ "De ambulance rijdt snel.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De ambulance rijdt snel."
+ },
+ "Daar zijn twee ambulances.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee ambulances."
+ },
+ "de pil": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De pil."
+ },
+ "Ik neem een pil.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik neem een pil."
+ },
+ "Daar zijn twee pillen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee pillen."
+ },
+ "de spuit": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De Spuit"
+ },
+ "De dokter heeft een spuit.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De dokter heeft een spuit."
+ },
+ "Daar zijn twee spuiten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee spuiten."
+ },
+ "de thermometer": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de thermometer."
+ },
+ "Ik pak de thermometer.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik pak de thermometer."
+ },
+ "Daar zijn twee thermometers.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee thermometers."
+ },
+ "de pleister": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de pleister."
+ },
+ "Ik doe een pleister op mijn arm.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik doe een pleister op mijn arm."
+ },
+ "Daar zijn twee pleisters.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee pleisters."
+ },
+ "de tandenborstel": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De Tandenborstel"
+ },
+ "Ik heb een nieuwe tandenborstel.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik heb een nieuwe Tandenborstel."
+ },
+ "Daar zijn twee tandenborstels.": {
+  "stem": "ronnie",
+  "snelheid": 1.0,
+  "herkend": "Daar zijn twee Tandenborstels."
+ },
+ "het bloed": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "het bloed."
+ },
+ "Ik zie bloed.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik zie plot.",
+  "MISLUKT": true
+ }
+}
