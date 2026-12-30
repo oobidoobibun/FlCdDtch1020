@@ -1,0 +1,338 @@
+{
+ "de computer": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de computer"
+ },
+ "Ik werk met de computer.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik werk met de computer."
+ },
+ "Daar zijn twee computers.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee computers."
+ },
+ "de telefoon": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de telefoon"
+ },
+ "Mijn telefoon is nieuw.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn telefoon is nieuw."
+ },
+ "Daar zijn twee telefoons.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee telefoons."
+ },
+ "de pen": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De pen."
+ },
+ "Ik schrijf met een pen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik schrijf met een pen."
+ },
+ "Daar zijn twee pennen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee pennen."
+ },
+ "het potlood": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Het potlood."
+ },
+ "Het potlood is kort.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het potlood is kort."
+ },
+ "Daar zijn twee potloden.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee potloden."
+ },
+ "de schaar": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De schaar."
+ },
+ "Ik knip papier met een schaar.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik knip papier met een schaar."
+ },
+ "Daar zijn twee scharen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee scharen."
+ },
+ "het kantoor": {
+  "stem": "pim",
+  "snelheid": 0.9,
+  "herkend": "Het kantoor."
+ },
+ "Ik werk op kantoor.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik werk op kantoor."
+ },
+ "Daar zijn twee kantoren.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee kantoren."
+ },
+ "de envelop": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De envelope.",
+  "MISLUKT": true
+ },
+ "Er zit een brief in de envelop.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Er zit een brief in de envelop."
+ },
+ "Daar zijn twee enveloppen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee enveloppen."
+ },
+ "de map": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "de map"
+ },
+ "Het papier zit in de map.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Het papier zit in de map."
+ },
+ "Daar zijn twee mappen.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee mappen."
+ },
+ "de printer": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de printer."
+ },
+ "De printer is kapot.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De printer is kapot."
+ },
+ "Daar zijn twee printers.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee printers."
+ },
+ "het toetsenbord": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Het Toetsenbord."
+ },
+ "Het toetsenbord is nieuw.": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "Het Toetsenbord is nieuw."
+ },
+ "Daar zijn twee toetsenborden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee toetsen worden.",
+  "MISLUKT": true
+ },
+ "de pinpas": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "De pinpas."
+ },
+ "Ik betaal met mijn pinpas.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Ik betaal met mijn pinpas."
+ },
+ "Daar zijn twee pinpassen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee pinpassen."
+ },
+ "de rekening": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De rekening."
+ },
+ "Ik betaal de rekening.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik betaal de rekening."
+ },
+ "Daar zijn twee rekeningen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee rekeningen."
+ },
+ "de batterij": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De batterij"
+ },
+ "De batterij is leeg.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De batterij is leeg."
+ },
+ "Daar zijn twee batterijen.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Daar zijn twee batterijen."
+ },
+ "de stekker": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de stekker"
+ },
+ "De stekker is los.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De stekker is los."
+ },
+ "Daar zijn twee stekkers.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Daar zijn twee stekkers."
+ },
+ "de hamer": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Hammer",
+  "MISLUKT": true
+ },
+ "Hij slaat met een hamer.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Hij slaat met een hamer."
+ },
+ "Daar zijn twee hamers.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Daar zijn twee hamer's."
+ },
+ "de schroevendraaier": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De schroevendraaier."
+ },
+ "Ik heb een schroevendraaier nodig.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Ik heb een schroevendraaier nodig."
+ },
+ "Daar zijn twee schroevendraaiers.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee schroevendraaiers."
+ },
+ "de bouwvakker": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De bouwvakker."
+ },
+ "De bouwvakker werkt buiten.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De bouwvakker werkt buiten."
+ },
+ "Daar zijn twee bouwvakkers.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee bouwvakkers."
+ },
+ "de kok": {
+  "stem": "pim",
+  "snelheid": 0.7,
+  "herkend": "de kok"
+ },
+ "De kok kookt soep.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Kok Kok Chub.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee koks.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee koks."
+ },
+ "de boer": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Boer"
+ },
+ "De boer heeft koeien.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De boer heeft koeien."
+ },
+ "Daar zijn twee boeren.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee boeren."
+ },
+ "de leraar": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De laar er.",
+  "MISLUKT": true
+ },
+ "De leraar praat met de klas.": {
+  "stem": "pim",
+  "snelheid": 0.9,
+  "herkend": "De leraar praat met de klas."
+ },
+ "Daar zijn twee leraren.": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "Daar zijn twee leraren."
+ },
+ "de piloot": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De piloot"
+ },
+ "De piloot vliegt naar Spanje.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De piloot vliegt naar Spanje."
+ },
+ "Daar zijn twee piloten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee piloten."
+ },
+ "de monteur": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de monteur."
+ },
+ "De monteur repareert mijn auto.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De monteur reparert mijn auto.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee monteurs.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee monteurs."
+ }
+}
