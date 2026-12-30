@@ -1,0 +1,235 @@
+{
+ "het brood": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "het brood"
+ },
+ "Het brood is vers.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het brood is vers."
+ },
+ "de kaas": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Kast",
+  "MISLUKT": true
+ },
+ "Ik eet kaas op mijn brood.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik eet kaas op mijn brood."
+ },
+ "de melk": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De melk."
+ },
+ "Zij drinkt een glas melk.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Zij drinkt een glas melk."
+ },
+ "de koffie": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de koffie."
+ },
+ "Ik drink koffie.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik drink koffie."
+ },
+ "de thee": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De thee."
+ },
+ "Zij drinkt thee.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zij drinkt thee."
+ },
+ "het water": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "het water"
+ },
+ "Hij drinkt water.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Hij drinkt water."
+ },
+ "het ei": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "Het ei."
+ },
+ "Ik eet een ei.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik eet een ei."
+ },
+ "de appel": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De appel."
+ },
+ "De appel is rood.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "De appel is rood."
+ },
+ "de banaan": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De banan.",
+  "MISLUKT": true
+ },
+ "De banaan is geel.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De banan is geel.",
+  "MISLUKT": true
+ },
+ "de sinaasappel": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De sinaasappel."
+ },
+ "De sinaasappel is oranje.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De China-zappel is oranje.",
+  "MISLUKT": true
+ },
+ "de aardbei": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Aardbij",
+  "MISLUKT": true
+ },
+ "Ik eet een aardbei.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik eten acht bij.",
+  "MISLUKT": true
+ },
+ "de tomaat": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "de tomat",
+  "MISLUKT": true
+ },
+ "Ik eet een tomaat.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Ik eet een tomaat."
+ },
+ "de wortel": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De wortel."
+ },
+ "De wortel is oranje.": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "De wortel is oranje."
+ },
+ "de aardappel": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Aardappel"
+ },
+ "Ik eet een aardappel met vis.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Ik eet een aardappel met vis."
+ },
+ "de vis": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "De vis."
+ },
+ "Wij eten vis.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Wij eten vis."
+ },
+ "het vlees": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het vlees."
+ },
+ "Hij eet vlees.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Hij eet vlees."
+ },
+ "de pizza": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "De pizza."
+ },
+ "Wij eten pizza.": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "Wij eten pizza."
+ },
+ "de soep": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De soep."
+ },
+ "Ik eet soep.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik eet soep."
+ },
+ "het ijs": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het ijs."
+ },
+ "Het ijs is koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het ijs is koud."
+ },
+ "het koekje": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Het koekje."
+ },
+ "Ik eet een koekje.": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "Ik eet een koekje."
+ },
+ "het bier": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Het beer.",
+  "MISLUKT": true
+ },
+ "Hij drinkt bier.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Hij drinkt bier."
+ },
+ "de wijn": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "De wijn."
+ },
+ "Zij drinkt een glas wijn.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zij drinkt een glas wijn."
+ },
+ "Goedendag. Ik leer Nederlands.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Goedendag, ik leer Nederlands."
+ }
+}
