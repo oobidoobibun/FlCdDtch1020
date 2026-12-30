@@ -248,5 +248,286 @@
   "stem": "ronnie",
   "snelheid": 0.85,
   "herkend": "In de winter is het koud."
+ },
+ "maandag": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Maandag."
+ },
+ "dinsdag": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Dinsdag"
+ },
+ "woensdag": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "Woensdag"
+ },
+ "donderdag": {
+  "stem": "pim",
+  "snelheid": 1.0,
+  "herkend": "Donderdag"
+ },
+ "vrijdag": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Vrijdag"
+ },
+ "zaterdag": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Zaterdag"
+ },
+ "zondag": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Zondag."
+ },
+ "januari": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "Januari"
+ },
+ "februari": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "februari"
+ },
+ "maart": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Matt.",
+  "MISLUKT": true
+ },
+ "april": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "April"
+ },
+ "mei": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "May.",
+  "MISLUKT": true
+ },
+ "juni": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "uni",
+  "MISLUKT": true
+ },
+ "juli": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Uli",
+  "MISLUKT": true
+ },
+ "augustus": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "Augustus."
+ },
+ "september": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "September"
+ },
+ "oktober": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Oktober."
+ },
+ "november": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "November"
+ },
+ "december": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "December"
+ },
+ "vandaag": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Vandaag."
+ },
+ "morgen": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Morgen."
+ },
+ "gisteren": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Gisteren"
+ },
+ "de week": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "De week"
+ },
+ "Daar zijn twee weken.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee weken."
+ },
+ "Op het weekend ben ik thuis.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Op het weekend ben ik thuis."
+ },
+ "Ik werk een uur.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Ik werk een uur."
+ },
+ "de minuut": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De minuut."
+ },
+ "Daar zijn twee minuten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee minuten."
+ },
+ "Op maandag werk ik.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Op maandag werk ik."
+ },
+ "Op dinsdag werk ik ook.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Op dinsdag werk ik ook."
+ },
+ "Op woensdag eet ik vis.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Op woensdag eet ik vis."
+ },
+ "Op donderdag ga ik naar het park.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Op donderdag ga ik naar het park."
+ },
+ "Op vrijdag drink ik bier.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Op vrijdag drink ik bier."
+ },
+ "Op zaterdag ben ik thuis.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Op zaterdag ben ik thuis."
+ },
+ "Op zondag eet ik taart.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Op zondag eet ik taart."
+ },
+ "In januari is het koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In januari is het koud."
+ },
+ "In februari ligt er sneeuw.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "In februari ligt er sneeuw."
+ },
+ "In maart waait de wind.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In maart weit de wind.",
+  "MISLUKT": true
+ },
+ "In april is er regen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In april is er regen."
+ },
+ "In mei is het mooi.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In mij is het mooi.",
+  "MISLUKT": true
+ },
+ "In juni is het warm.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In juni is het warm."
+ },
+ "In juli is het heel warm.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "In Juli is het heel warm."
+ },
+ "In augustus is het warm.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In augustus is het warm."
+ },
+ "In september is het nog warm.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In september is het nog warm."
+ },
+ "In oktober is het herfst.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "In oktober is het herfst."
+ },
+ "In november is het koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In november is het koud."
+ },
+ "In december is het winter.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "In december is het winter."
+ },
+ "Vandaag is het warm.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Vandaag is het warm."
+ },
+ "Morgen is het koud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Morgen is het koud."
+ },
+ "Gisteren was het warm.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Gisteren was het warm."
+ },
+ "Een week heeft zeven dagen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Een week heeft zeven dagen."
+ },
+ "het weekend": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Het weekend."
+ },
+ "het uur": {
+  "stem": "pim",
+  "snelheid": 0.8,
+  "herkend": "Het uur."
+ },
+ "Daar zijn twee uren.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee uren."
+ },
+ "Wacht een minuut.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Wacht een minuut."
  }
 }
