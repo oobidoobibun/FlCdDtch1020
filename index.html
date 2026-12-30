@@ -193,7 +193,7 @@ function stemLijst(){
   if(!("speechSynthesis" in window))return "";
   const nl=speechSynthesis.getVoices().filter(x=>x.lang.toLowerCase().startsWith("nl"));
   if(!nl.length)return "";
-  return nl.map(x=>`<button data-a="zetStem" data-n="${x.voiceURI.replace(/"/g,"&quot;")}" style="width:100%;margin-top:8px">${stem&&stem.voiceURI===x.voiceURI?"✅ ":""}${x.name} <small>(${x.lang}, ${stemSoort(x)})</small></button>`).join("");
+  return nl.map(x=>`<button data-a="zetStem" data-n="${x.voiceURI.replace(/"/g,"&quot;")}" style="width:100%;margin-top:8px">${stem&&stem.voiceURI===x.voiceURI?"✅ ":""}${x.name} <small>(${x.lang}, ${stemSoort(x)})</small><br><small class="mute" style="word-break:break-all">${x.voiceURI}</small></button>`).join("");
 }
 function kiesStem(){
   zoekStem();
