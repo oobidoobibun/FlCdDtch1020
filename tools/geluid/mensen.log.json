@@ -1,0 +1,183 @@
+{
+ "de man": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De man"
+ },
+ "De man drinkt koffie.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De man drinkt koffie."
+ },
+ "Daar zijn twee mannen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee mannen."
+ },
+ "de vrouw": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De vrouw"
+ },
+ "De vrouw drinkt thee.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De vrouw drinkt thee."
+ },
+ "Daar zijn twee vrouwen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee vrouwen."
+ },
+ "de jongen": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De jongen."
+ },
+ "De jongen eet een appel.": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "De jongen eet een appel."
+ },
+ "Daar zijn twee jongens.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee jongens."
+ },
+ "het meisje": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Het meisje"
+ },
+ "Het meisje drinkt melk.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Het meisje drinkt melk."
+ },
+ "Daar zijn twee meisjes.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee meisjes."
+ },
+ "de baby": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De baby."
+ },
+ "De baby slaapt.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De baby slaapt."
+ },
+ "Daar zijn twee baby's.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "Daar zijn twee baby's."
+ },
+ "de opa": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De opa"
+ },
+ "Mijn opa is oud.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn opa is oud."
+ },
+ "Daar zijn twee opa's.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee opa's."
+ },
+ "de oma": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Oma"
+ },
+ "Mijn oma is lief.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn oma is lief."
+ },
+ "Daar zijn twee oma's.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee oma's."
+ },
+ "de vader": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De vader."
+ },
+ "Mijn vader werkt.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn vader werkt."
+ },
+ "Daar zijn twee vaders.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee vaders."
+ },
+ "de moeder": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De moeder"
+ },
+ "Mijn moeder kookt.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn moeder kookt."
+ },
+ "Daar zijn twee moeders.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee moeders."
+ },
+ "het gezin": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Het gezin."
+ },
+ "Mijn gezin woont in Rotterdam.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Mijn gezin woont in Rotterdam."
+ },
+ "Daar zijn twee gezinnen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee gezinnen."
+ },
+ "de koning": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De koning."
+ },
+ "De koning woont in Nederland.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De koning woont in Nederland."
+ },
+ "Daar zijn twee koningen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee koningen."
+ },
+ "de prinses": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De Princess.",
+  "MISLUKT": true
+ },
+ "De prinses is mooi.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De prinses is mooi."
+ },
+ "Daar zijn twee prinsessen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee prinsessen."
+ }
+}
