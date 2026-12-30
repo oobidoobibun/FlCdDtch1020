@@ -1,0 +1,235 @@
+{
+ "wie": {
+  "stem": "ronnie",
+  "snelheid": 1.0,
+  "herkend": "Wie?"
+ },
+ "Wie is dat?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Wie is dat?"
+ },
+ "wat": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Wat?"
+ },
+ "Wat is dit?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Wat is dit?"
+ },
+ "waar": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Waar?"
+ },
+ "Waar is de bus?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Waar is de bus?"
+ },
+ "waarom": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Waarom?"
+ },
+ "Waarom ben je moe?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Waarom ben je moe?"
+ },
+ "wanneer": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Wanneer"
+ },
+ "Wanneer eet je?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Wanneer eet je?"
+ },
+ "hoe": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Woe",
+  "MISLUKT": true
+ },
+ "Hoe ga je naar het werk?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Hoe ga je naar het werk?"
+ },
+ "hoeveel": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "Hoeveel?"
+ },
+ "Hoeveel kost de fiets?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Hoeveel kost de fiets?"
+ },
+ "welke": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Welke?"
+ },
+ "Welke fiets is van jou?": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Welke fiets is van jou?"
+ },
+ "in": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "In"
+ },
+ "De vis zit in het water.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De vis zit in het water."
+ },
+ "op": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ohp.",
+  "MISLUKT": true
+ },
+ "De kat zit op de stoel.": {
+  "stem": "ronnie",
+  "snelheid": 0.75,
+  "herkend": "De kat zit op de stoel."
+ },
+ "onder": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Onder"
+ },
+ "De kat zit onder de stoel.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "De kat zit onder de stoel."
+ },
+ "boven": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "boven"
+ },
+ "De vogel vliegt boven het huis.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De vogel vliegt boven het huis."
+ },
+ "naast": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Naast."
+ },
+ "De fiets staat naast de auto.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De fiets staat naast de auto."
+ },
+ "achter": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Achter"
+ },
+ "De kat loopt achter de hond.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "De kat loopt achter de hond."
+ },
+ "en": {
+  "stem": "pim",
+  "snelheid": 0.7,
+  "herkend": "En..."
+ },
+ "De bal is zwart en wit.": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "De bal is zwart en wit."
+ },
+ "of": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Of"
+ },
+ "Drink je koffie of thee?": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "drink je koffie of thee"
+ },
+ "maar": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Maar..."
+ },
+ "Hij is arm maar blij.": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "Hij is arm maar blij."
+ },
+ "geen": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Geen."
+ },
+ "Ik heb geen geld.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik heb geen geld."
+ },
+ "niet": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Niet."
+ },
+ "Ik drink niet.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Ik drink niet."
+ },
+ "veel": {
+  "stem": "pim",
+  "snelheid": 0.95,
+  "herkend": "Veel."
+ },
+ "Ik heb veel appels.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Ik heb veel oppels.",
+  "MISLUKT": true
+ },
+ "weinig": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Weinig"
+ },
+ "De beer heeft weinig eten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "De beer heeft weinig eten."
+ },
+ "met": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "met"
+ },
+ "Ik drink koffie met melk.": {
+  "stem": "ronnie",
+  "snelheid": 0.9,
+  "herkend": "Ik drink koffie met melk."
+ },
+ "zonder": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Zonder."
+ },
+ "Ik drink koffie zonder melk.": {
+  "stem": "ronnie",
+  "snelheid": 0.7,
+  "herkend": "Ik drink koffie zonder melk."
+ }
+}
