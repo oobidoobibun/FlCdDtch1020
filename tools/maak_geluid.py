@@ -7,7 +7,7 @@ Vereist: pip install sherpa-onnx==1.13.8 numpy lameenc
 Modellen (uitgepakt in --modellen):
   vits-piper-nl_NL-ronnie-medium, vits-piper-nl_NL-pim-medium, sherpa-onnx-whisper-small
 """
-import argparse, base64, json, re, sys
+import argparse, base64, json, re, sys, unicodedata
 from pathlib import Path
 import numpy as np, sherpa_onnx as so, lameenc
 
@@ -33,7 +33,8 @@ def zin(t):
     return t if t[-1] in ".?!" else t + "."
 
 def norm(t):
-    t = t.lower().replace("'", "")
+    t = unicodedata.normalize("NFD", t.lower().replace("'", ""))
+    t = "".join(c for c in t if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9]+", " ", t).strip()
 
 def tts(modellen, naam):
