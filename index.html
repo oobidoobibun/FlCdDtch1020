@@ -176,19 +176,34 @@ function controleer(getypt,c,eisLidwoord){
 
 /* ===== Audio (nl-NL stem van het toestel) ===== */
 let stem=null,stemenGeladen=false;
-function kiesStem(){
+function zoekStem(){
   if(!("speechSynthesis" in window))return;
   const v=speechSynthesis.getVoices();stemenGeladen=v.length>0;
   stem=v.find(x=>x.lang.replace("_","-").toLowerCase()==="nl-nl")||v.find(x=>x.lang.toLowerCase().startsWith("nl"))||null;
+}
+function kiesStem(){
+  zoekStem();
   if(window.klaarGeladen&&S.view!=="sessie")render();
 }
-if("speechSynthesis" in window){speechSynthesis.onvoiceschanged=kiesStem;kiesStem();}
+if("speechSynthesis" in window){speechSynthesis.onvoiceschanged=kiesStem;zoekStem();}
 const geenStem=()=>!("speechSynthesis" in window)||(stemenGeladen&&!stem);
+let meldTimer=null;
+function meld(t){
+  let m=document.getElementById("geluidmelding");
+  if(!m){m=document.createElement("div");m.id="geluidmelding";m.setAttribute("role","alert");
+    m.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:99;background:#c62828;color:#fff;padding:14px;border-radius:12px;font-weight:600;text-align:center";
+    document.body.appendChild(m);}
+  m.textContent=t;m.style.display="block";clearTimeout(meldTimer);meldTimer=setTimeout(()=>{m.style.display="none";},4000);
+}
 function zeg(t){
-  if(!("speechSynthesis" in window))return;
-  speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(t);u.lang="nl-NL";if(stem)u.voice=stem;u.rate=.85;
-  speechSynthesis.speak(u);
+  if(!("speechSynthesis" in window)){meld("🔇 Geen geluid op dit toestel");return;}
+  const ss=speechSynthesis;
+  if(ss.speaking||ss.pending)ss.cancel();
+  if(!stem)zoekStem();
+  const u=new SpeechSynthesisUtterance(t);u.lang="nl-NL";u.volume=1;u.rate=.85;if(stem)u.voice=stem;
+  u.onerror=e=>{if(e.error==="interrupted"||e.error==="canceled")return;meld("🔇 Geen geluid. Zet de stilteschakelaar uit en het volume omhoog.");};
+  ss.speak(u);
+  if(ss.paused)ss.resume();
 }
 const spreekTekst=c=>c.article+" "+c.word;
 
@@ -226,7 +241,7 @@ function start(deck,oefen){
   prep();render();
 }
 function prep(){
-  S.fb=null;S.getoond=false;S.opties=null;
+  S.fb=null;S.hint=false;S.getoond=false;S.opties=null;
   const it=S.q[0];if(!it)return;
   const c=CARDS[it.id],d=DECKS.find(x=>x.id===c.deck);
   if(it.mode===2||it.mode===3)S.opties=shuffle([c,...shuffle(d.kaarten.filter(x=>x!==c)).slice(0,3)]);
@@ -299,6 +314,10 @@ function instel(){
     <textarea id="tekst" spellcheck="false" autocapitalize="off" autocorrect="off" aria-label="Tekst">${exportTekst()}</textarea>
     <div class="row" style="margin-top:10px"><button data-a="kopieer">📋 Kopieer</button><button data-a="importeer">📥 Laad</button></div>
     <div id="melding" class="mute" style="margin-top:8px;min-height:1.4em" role="status"></div></div>
+  <div class="panel"><div class="prompt">Geluid</div>
+    <p class="mute" style="margin:6px 0 10px">Hoor je niets? Zet de stilteschakelaar uit en zet het volume hoger.</p>
+    <button data-a="testStem">🔊 Test</button>
+    <div id="stemnaam" class="mute" style="margin-top:8px;min-height:1.4em" role="status"></div></div>
   <button data-a="wis">🗑️ Alles wissen</button>`;
 }
 function klaar(){
@@ -314,9 +333,10 @@ function kaart(){
   const verder=`<button class="primary" style="width:100%" data-a="verder">➡️ Verder</button>`;
   const fbHtml=fb?`<div class="fb ${fb.ok?"ok":"bad"}" role="status">${fb.ok?"✅":"❌"} ${fb.tekst}</div>`:"";
   if(m===1){
-    body=`<div class="pic">${c.emoji}</div><div class="word">${woordHtml(c)}</div><div class="mute">${mvTekst(c)}</div>
+    body=S.getoond?`<div class="pic">${c.emoji}</div><div class="word">${woordHtml(c)}</div><div class="mute">${mvTekst(c)}</div>
     <div class="sent">${zinHtml(c,false)}</div>
-    <div class="row" style="width:100%">${luisterKnop("zegWoord","Luister")}${luisterKnop("zegZin","Zin")}</div>${verder}`;
+    <div class="row" style="width:100%">${luisterKnop("zegWoord","Luister")}${luisterKnop("zegZin","Zin")}</div>${verder}`
+    :`<div class="prompt">👀 Kijk goed</div><div class="pic">${c.emoji}</div><button class="primary" style="width:100%" data-a="toon">👁️ Toon</button>`;
   }else if(m===2){
     body=`<div class="prompt">👂 Luister en kies</div>${luisterKnop("zegWoord","Luister",'style="width:100%;min-height:72px;font-size:1.4rem"')}
     <div class="grid">${S.opties.map((o,i)=>`<button data-a="kiesPlaatje" data-i="${i}" aria-label="Plaatje ${i+1}" ${fb?"disabled":""} class="${fb?(o===c?"ok":fb.gekozen===i?"bad":""):""}">${o.emoji}</button>`).join("")}</div>
@@ -333,11 +353,12 @@ function kaart(){
      :`<button class="primary" style="width:100%" data-a="toon">👁️ Toon</button>`}`;
   }else if(m===5||m===6){
     const zin=m===6;
-    body=`<div class="prompt">${zin?"✏️ Vul in":"⌨️ Typ het woord"}</div><div class="pic">${c.emoji}</div>
+    body=`<div class="prompt">${zin?"✏️ Vul in":"⌨️ Typ het woord"}</div>${!zin||S.hint||fb?`<div class="pic">${c.emoji}</div>`:""}
     ${zin&&!fb?`<div class="sent">${zinHtml(c,true)}</div>`:""}
     ${fb?`${fbHtml}${zin?`<div class="sent">${zinHtml(c,false)}</div>`:`<div class="word">${woordHtml(c)}</div>`}
       <div class="row" style="width:100%">${luisterKnop("zegWoord","Luister")}${zin?luisterKnop("zegZin","Zin"):""}</div>${verder}`
     :`<input id="inv" type="text" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${zin?"…":"de / het …"}" aria-label="Antwoord">
+      ${zin&&!S.hint?`<button style="width:100%" data-a="hint">💡 Plaatje</button>`:""}
       <button class="primary" style="width:100%" data-a="check">✔️ Nakijken</button>`}`;
   }
   $app.innerHTML=`<div class="top"><button class="ghost" data-a="home" aria-label="Stop">✕</button>
@@ -373,12 +394,15 @@ document.addEventListener("click",e=>{
     case "zegWoord":return zeg(spreekTekst(c));
     case "zegZin":return zeg(c.sentence);
     case "verder":return volgende();
+    case "hint":{const v=document.getElementById("inv").value;S.hint=true;render();const n=document.getElementById("inv");if(n)n.value=v;return;}
+    case "testStem":{zeg("Goedendag. Ik leer Nederlands.");zoekStem();
+      const e=document.getElementById("stemnaam");if(e)e.textContent=stem?"Stem: "+stem.name:"🔇 Geen Nederlandse stem";return;}
     case "toon":S.getoond=true;render();return zeg(spreekTekst(c));
     case "punt":{const p=+b.dataset.p;resultaat(p>1,p);return volgende();}
     case "kiesPlaatje":case "kiesWoord":{
       const ok=S.opties[i]===c;resultaat(ok,3);S.fb={ok,tekst:ok?"Goed!":"Niet goed.",gekozen:i};render();
       zeg(spreekTekst(c));
-      if(ok)setTimeout(()=>{if(S.q[0]===it)volgende();},1100);return;}
+      if(ok)setTimeout(()=>{if(S.q&&S.q[0]===it)volgende();},1100);return;}
     case "check":{
       const inv=document.getElementById("inv"),r=controleer(inv.value,c,it.mode===5);
       resultaat(r.ok,3);S.fb={ok:r.ok,tekst:feedbackTekst(r,c)};render();
