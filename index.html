@@ -181,7 +181,10 @@ let stem=null,stemenGeladen=false;
 function zoekStem(){
   if(!("speechSynthesis" in window))return;
   const v=speechSynthesis.getVoices();stemenGeladen=v.length>0;
-  stem=v.find(x=>x.lang.replace("_","-").toLowerCase()==="nl-nl")||v.find(x=>x.lang.toLowerCase().startsWith("nl"))||null;
+  const nl=v.filter(x=>x.lang.toLowerCase().startsWith("nl"));
+  // Beste eerst: Premium/Enhanced, dan nl-NL, dan de rest
+  const punten=x=>(/premium|enhanced|verbeterd|uitgebreid|natural/i.test(x.name)?4:0)+(x.lang.replace("_","-").toLowerCase()==="nl-nl"?2:0)+(x.localService?1:0);
+  stem=nl.sort((x,y)=>punten(y)-punten(x))[0]||null;
 }
 function kiesStem(){
   zoekStem();
