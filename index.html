@@ -183,15 +183,17 @@ function zoekStem(){
   const v=speechSynthesis.getVoices();stemenGeladen=v.length>0;
   const nl=v.filter(x=>x.lang.toLowerCase().startsWith("nl"));
   // Beste eerst: Premium/Enhanced, dan nl-NL, dan de rest
-  const punten=x=>(/premium|enhanced|verbeterd|uitgebreid|natural/i.test(x.name)?4:0)+(x.lang.replace("_","-").toLowerCase()==="nl-nl"?2:0)+(x.localService?1:0);
+  const punten=x=>(/premium|enhanced|verbeterd|uitgebreid|natural/i.test(x.name+" "+x.voiceURI)?4:0)+(x.lang.replace("_","-").toLowerCase()==="nl-nl"?2:0)+(x.localService?1:0);
   let gekozen=null;try{gekozen=localStorage.getItem("nl-a1-stem");}catch(e){}
-  stem=nl.find(x=>x.name===gekozen)||nl.sort((x,y)=>punten(y)-punten(x))[0]||null;
+  stem=nl.find(x=>x.voiceURI===gekozen)||nl.sort((x,y)=>punten(y)-punten(x))[0]||null;
 }
+// iOS geeft alleen de voiceURI de kwaliteit (compact/enhanced/premium)
+const stemSoort=x=>{const t=x.name+" "+x.voiceURI;return /premium/i.test(t)?"Premium":/enhanced|verbeterd|uitgebreid/i.test(t)?"Verbeterd":"Standaard";};
 function stemLijst(){
   if(!("speechSynthesis" in window))return "";
   const nl=speechSynthesis.getVoices().filter(x=>x.lang.toLowerCase().startsWith("nl"));
   if(!nl.length)return "";
-  return nl.map(x=>`<button data-a="zetStem" data-n="${x.name.replace(/"/g,"&quot;")}" style="width:100%;margin-top:8px">${stem&&stem.name===x.name?"✅ ":""}${x.name} <small>(${x.lang})</small></button>`).join("");
+  return nl.map(x=>`<button data-a="zetStem" data-n="${x.voiceURI.replace(/"/g,"&quot;")}" style="width:100%;margin-top:8px">${stem&&stem.voiceURI===x.voiceURI?"✅ ":""}${x.name} <small>(${x.lang}, ${stemSoort(x)})</small></button>`).join("");
 }
 function kiesStem(){
   zoekStem();
@@ -407,7 +409,7 @@ document.addEventListener("click",e=>{
     case "zegZin":return zeg(c.sentence);
     case "verder":return volgende();
     case "testStem":{zeg("Goedendag. Ik leer Nederlands.");zoekStem();
-      const e=document.getElementById("stemnaam");if(e)e.textContent=stem?"Stem: "+stem.name:"🔇 Geen Nederlandse stem";return;}
+      const e=document.getElementById("stemnaam");if(e)e.textContent=stem?"Stem: "+stem.name+" ("+stemSoort(stem)+")":"🔇 Geen Nederlandse stem";return;}
     case "zetStem":{try{localStorage.setItem("nl-a1-stem",b.dataset.n);}catch(x){}
       zoekStem();render();zeg("Goedendag. Ik leer Nederlands.");return;}
     case "toon":S.getoond=true;render();return zeg(spreekTekst(c));
