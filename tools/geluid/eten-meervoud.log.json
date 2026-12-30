@@ -1,0 +1,99 @@
+{
+ "Daar zijn twee broden.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee broden."
+ },
+ "Daar zijn twee kazen.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee kazen."
+ },
+ "Daar zijn twee koffies.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee koffies."
+ },
+ "Daar zijn twee thees.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee tees.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee eieren.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee eieren."
+ },
+ "Daar zijn twee appels.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee appels."
+ },
+ "Daar zijn twee bananen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee bananen."
+ },
+ "Daar zijn twee sinaasappels.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee sinaasappels."
+ },
+ "Daar zijn twee aardbeien.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee uitbeën.",
+  "MISLUKT": true
+ },
+ "Daar zijn twee tomaten.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee tomaten."
+ },
+ "Daar zijn twee wortels.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee wortels."
+ },
+ "Daar zijn twee aardappels.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee aardappels."
+ },
+ "Daar zijn twee vissen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee vissen."
+ },
+ "Daar zijn twee pizza's.": {
+  "stem": "ronnie",
+  "snelheid": 0.8,
+  "herkend": "Daar zijn twee pizzas."
+ },
+ "Daar zijn twee soepen.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee soepen."
+ },
+ "Daar zijn twee ijsjes.": {
+  "stem": "pim",
+  "snelheid": 0.7,
+  "herkend": "Daar zijn twee ijsjes."
+ },
+ "Daar zijn twee koekjes.": {
+  "stem": "pim",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee koekjes."
+ },
+ "Daar zijn twee bieren.": {
+  "stem": "ronnie",
+  "snelheid": 0.85,
+  "herkend": "Daar zijn twee bieren."
+ },
+ "Daar zijn twee wijnen.": {
+  "stem": "pim",
+  "snelheid": 0.75,
+  "herkend": "Daar zijn twee wijnen."
+ }
+}
